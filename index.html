@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velour — Contemporary Fine Dining</title>
+  <meta name="description" content="Velour — where culinary artistry meets intimate atmosphere." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ▸ LOADER -->
+  <div id="loader" class="loader">
+    <div class="loader-ring"></div>
+    <span class="loader-name">Velour</span>
+  </div>
+
+  <!-- ▸ NAVIGATION -->
+  <header id="header" class="header">
+    <nav class="nav">
+      <a href="#hero" class="nav-brand">
+        Velour<span class="brand-slash">/</span>
+      </a>
+      <ul class="nav-list" id="navList">
+        <li><a href="#about"       class="nav-item">About</a></li>
+        <li><a href="#menu"        class="nav-item">Menu</a></li>
+        <li><a href="#chef"        class="nav-item">Chef</a></li>
+        <li><a href="#gallery"     class="nav-item">Gallery</a></li>
+        <li><a href="#reservation" class="nav-item nav-reserve">Reserve</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ▸ HERO -->
+  <section id="hero" class="hero">
+    <!-- ★ Replace: set your hero image as CSS background on .hero-bg -->
+    <div class="hero-bg">
+      <div class="hero-grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow fade-up">Est. 2017 &nbsp;/&nbsp; Bonifacio Global City</p>
+      <h1 class="hero-title fade-up">
+        Where Every<br /><em>Plate Tells</em><br />a Story
+      </h1>
+      <p class="hero-tagline fade-up">Exquisite dining. Intimate atmosphere. Unforgettable craft.</p>
+      <div class="hero-actions fade-up">
+        <a href="#menu"        class="btn btn-primary">View Menu</a>
+        <a href="#reservation" class="btn btn-ghost">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ▸ ABOUT -->
+  <section id="about" class="about">
+    <div class="about-image-col">
+      <!-- ★ Replace: add <img src="your-photo.jpg" alt="..."> here -->
+      <div class="img-block" data-ph="Restaurant interior photo">
+        <i class="ph-icon">🍽</i>
+      </div>
+      <div class="about-accent-card">
+        <span class="accent-number">15+</span>
+        <span class="accent-label">Years of craft</span>
+      </div>
+    </div>
+    <div class="about-text-col">
+      <p class="section-eyebrow fade-up">/ Our Story</p>
+      <h2 class="section-title fade-up">Rooted in Tradition,<br /><em>Driven by Curiosity</em></h2>
+      <div class="section-rule fade-up"></div>
+      <p class="about-body fade-up">
+        Velour began as a single conviction: that the finest meal is one made with complete
+        attention — to the ingredient, the season, and the guest. Founded by Chef Isabelle
+        Cruz after a decade in Lyon and Tokyo, we opened our doors in 2017 with eight tables
+        and a blackboard menu that changed daily.
+      </p>
+      <p class="about-body fade-up">
+        Today, that same spirit drives every service. Our kitchen sources within 150 kilometres,
+        our wine list favours small producers, and our team trains together every morning.
+        Nothing here is accidental.
+      </p>
+      <div class="about-pillars fade-up">
+        <div class="pillar">
+          <span class="pillar-icon">◈</span>
+          <span>Farm-sourced ingredients</span>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon">◈</span>
+          <span>Seasonal tasting menus</span>
+        </div>
+        <div class="pillar">
+          <span class="pillar-icon">◈</span>
+          <span>Curated natural wines</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ▸ MENU -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-eyebrow light">/ Seasonal Selection</p>
+        <h2 class="section-title light">The Menu</h2>
+        <div class="section-rule"></div>
+      </div>
+
+      <!-- Filter tabs -->
+      <div class="menu-tabs fade-up" id="menuTabs">
+        <button class="tab active" data-cat="appetizers">Appetizers</button>
+        <button class="tab" data-cat="mains">Main Course</button>
+        <button class="tab" data-cat="desserts">Desserts</button>
+        <button class="tab" data-cat="drinks">Drinks</button>
+      </div>
+
+      <!-- Menu grid -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- APPETIZERS -->
+        <div class="menu-card" data-cat="appetizers">
+          <!-- ★ Replace placeholder with: <img src="/images/dish.jpg" alt="..."> -->
+          <div class="menu-card-img" data-ph="Dish photo">🥣</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>French Onion Soup</h3>
+              <span class="menu-price">₱520</span>
+            </div>
+            <p>Caramelised onion broth, Gruyère croûte, thyme oil.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="appetizers">
+          <div class="menu-card-img" data-ph="Dish photo">🥗</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Burrata & Heirloom</h3>
+              <span class="menu-price">₱680</span>
+            </div>
+            <p>Stracciatella burrata, heritage tomatoes, basil oil, aged balsamic.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="appetizers">
+          <div class="menu-card-img" data-ph="Dish photo">🍢</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Foie Gras Torchon</h3>
+              <span class="menu-price">₱980</span>
+            </div>
+            <p>Duck foie gras, brioche toast, Sauternes jelly, micro herbs.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="appetizers">
+          <div class="menu-card-img" data-ph="Dish photo">🦐</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Prawn Bisque</h3>
+              <span class="menu-price">₱560</span>
+            </div>
+            <p>Tiger prawn reduction, crème fraîche, chive oil, sourdough crisp.</p>
+          </div>
+        </div>
+
+        <!-- MAINS -->
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-card-img" data-ph="Dish photo">🦆</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Duck Confit Rossini</h3>
+              <span class="menu-price">₱1,850</span>
+            </div>
+            <p>Slow-rendered duck leg, black truffle, Port wine jus, brioche croutons.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-card-img" data-ph="Dish photo">🐟</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Seared Sea Bass</h3>
+              <span class="menu-price">₱1,650</span>
+            </div>
+            <p>Line-caught sea bass, saffron beurre blanc, fennel confit, capers.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-card-img" data-ph="Dish photo">🥩</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Wagyu Entrecôte</h3>
+              <span class="menu-price">₱3,200</span>
+            </div>
+            <p>250g MB5+ wagyu, bone marrow butter, pommes frites, béarnaise.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="mains">
+          <div class="menu-card-img" data-ph="Dish photo">🍄</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Wild Mushroom Risotto</h3>
+              <span class="menu-price">₱1,200</span>
+            </div>
+            <p>Carnaroli rice, forest mushrooms, Parmigiano-Reggiano, truffle oil. <em>(V)</em></p>
+          </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="menu-card" data-cat="desserts">
+          <div class="menu-card-img" data-ph="Dish photo">🍫</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Chocolate Tarte Tatin</h3>
+              <span class="menu-price">₱650</span>
+            </div>
+            <p>Warm dark chocolate tart, salted caramel, Chantilly, gold leaf.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="desserts">
+          <div class="menu-card-img" data-ph="Dish photo">🍮</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Crème Brûlée</h3>
+              <span class="menu-price">₱480</span>
+            </div>
+            <p>Tahitian vanilla custard, torched caramel, seasonal berry compote.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="desserts">
+          <div class="menu-card-img" data-ph="Dish photo">☁️</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Île Flottante</h3>
+              <span class="menu-price">₱420</span>
+            </div>
+            <p>Soft meringue, crème anglaise, praline, spun caramel.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="desserts">
+          <div class="menu-card-img" data-ph="Dish photo">🍓</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Strawberry Vacherin</h3>
+              <span class="menu-price">₱520</span>
+            </div>
+            <p>Fresh strawberry sorbet, meringue, Chantilly, freeze-dried berry dust.</p>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="menu-card" data-cat="drinks">
+          <div class="menu-card-img" data-ph="Drink photo">🍷</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Château Margaux 2018</h3>
+              <span class="menu-price">₱4,800</span>
+            </div>
+            <p>Full-bodied Bordeaux. Dark cherry, cedar, and tobacco notes.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="drinks">
+          <div class="menu-card-img" data-ph="Drink photo">🍸</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Velour Negroni</h3>
+              <span class="menu-price">₱580</span>
+            </div>
+            <p>House gin, Campari, sweet vermouth, orange peel, smoked rosemary.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="drinks">
+          <div class="menu-card-img" data-ph="Drink photo">🥂</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>Krug Grande Cuvée</h3>
+              <span class="menu-price">₱3,600</span>
+            </div>
+            <p>Multi-vintage prestige champagne. Toasted brioche, dried apricot, hazelnut.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-cat="drinks">
+          <div class="menu-card-img" data-ph="Drink photo">🫖</div>
+          <div class="menu-card-body">
+            <div class="menu-card-meta">
+              <h3>House Mocktail</h3>
+              <span class="menu-price">₱320</span>
+            </div>
+            <p>Yuzu, lychee, ginger beer, mint. Non-alcoholic, refreshing.</p>
+          </div>
+        </div>
+
+      </div><!-- /menu-grid -->
+    </div>
+  </section>
+
+  <!-- ▸ CHEF -->
+  <section id="chef" class="chef-section">
+    <div class="chef-image-col">
+      <!-- ★ Replace: add <img src="chef-portrait.jpg" alt="Chef Isabelle Cruz"> -->
+      <div class="img-block chef-img-block" data-ph="Chef portrait photo">
+        <i class="ph-icon">👨‍🍳</i>
+      </div>
+    </div>
+    <div class="chef-text-col">
+      <p class="section-eyebrow fade-up">/ Meet the Chef</p>
+      <h2 class="section-title fade-up">Isabelle Cruz</h2>
+      <div class="section-rule fade-up"></div>
+      <p class="chef-body fade-up">
+        Trained at Institut Paul Bocuse in Lyon and refined under three Michelin-starred kitchens
+        across France and Japan, Chef Isabelle brings over two decades of precision and warmth
+        to every plate she creates.
+      </p>
+      <p class="chef-body fade-up">
+        Her philosophy is grounded in restraint — fewer ingredients, more intention. "The best
+        dish is the one that surprises you with its simplicity," she says. In 2022, Velour was
+        awarded Miele Guide's Best New Fine Dining establishment under her direction.
+      </p>
+      <div class="chef-awards fade-up">
+        <div class="award">
+          <span class="award-icon">✦</span>
+          <div>
+            <strong>Miele Guide 2022</strong>
+            <span>Best New Fine Dining</span>
+          </div>
+        </div>
+        <div class="award">
+          <span class="award-icon">✦</span>
+          <div>
+            <strong>Institut Paul Bocuse</strong>
+            <span>Grand Diplôme, Lyon</span>
+          </div>
+        </div>
+        <div class="award">
+          <span class="award-icon">✦</span>
+          <div>
+            <strong>20+ Years</strong>
+            <span>International kitchen experience</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ▸ GALLERY -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <div class="section-header fade-up">
+        <p class="section-eyebrow">/ Visual Stories</p>
+        <h2 class="section-title">From Our Kitchen</h2>
+        <div class="section-rule"></div>
+      </div>
+      <div class="gallery-grid fade-up">
+        <!-- ★ Replace each .gallery-cell with <img src="..." alt="..."> inside the div -->
+        <div class="gallery-cell tall"   data-ph="Food photo"><span>🍽</span></div>
+        <div class="gallery-cell"        data-ph="Dish photo"><span>🥘</span></div>
+        <div class="gallery-cell"        data-ph="Interior"><span>🕯</span></div>
+        <div class="gallery-cell wide"   data-ph="Kitchen"><span>🔪</span></div>
+        <div class="gallery-cell"        data-ph="Dessert"><span>🍰</span></div>
+        <div class="gallery-cell"        data-ph="Wine"><span>🍷</span></div>
+        <div class="gallery-cell tall"   data-ph="Chef"><span>👨‍🍳</span></div>
+        <div class="gallery-cell"        data-ph="Table setting"><span>🕊</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ▸ RESERVATION -->
+  <section id="reservation" class="reservation-section">
+    <!-- ★ Replace: set your background image in CSS on .reservation-section -->
+    <div class="reservation-overlay"></div>
+    <div class="container">
+      <div class="reservation-inner">
+        <div class="reservation-info fade-up">
+          <p class="section-eyebrow light">/ Find Us</p>
+          <h2 class="section-title light">Reserve<br /><em>Your Table</em></h2>
+          <div class="section-rule"></div>
+          <div class="info-list">
+            <div class="info-item">
+              <span class="info-icon">◎</span>
+              <div>
+                <strong>Address</strong>
+                <p>12 Burgos Circle, BGC<br />Taguig City, Metro Manila</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">◎</span>
+              <div>
+                <strong>Phone</strong>
+                <p>+63 2 8888 9999</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">◎</span>
+              <div>
+                <strong>Email</strong>
+                <p>hello@velourph.com</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <span class="info-icon">◎</span>
+              <div>
+                <strong>Hours</strong>
+                <p>Tue–Sun / 12PM–11PM<br />Closed Mondays</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="reservation-form fade-up" id="reservationForm" novalidate>
+          <h3>Make a Reservation</h3>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="resName">Full Name</label>
+              <input type="text" id="resName" name="name" placeholder="Your name" />
+              <span class="err" id="errName"></span>
+            </div>
+            <div class="form-field">
+              <label for="resEmail">Email</label>
+              <input type="email" id="resEmail" name="email" placeholder="you@email.com" />
+              <span class="err" id="errEmail"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="resDate">Date</label>
+              <input type="date" id="resDate" name="date" />
+              <span class="err" id="errDate"></span>
+            </div>
+            <div class="form-field">
+              <label for="resTime">Time</label>
+              <select id="resTime" name="time">
+                <option value="">Select time</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+              <span class="err" id="errTime"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="resGuests">Number of Guests</label>
+            <select id="resGuests" name="guests">
+              <option value="">Select guests</option>
+              <option>1</option><option>2</option><option>3</option>
+              <option>4</option><option>5</option><option>6</option><option>7</option>
+            </select>
+            <span class="err" id="errGuests"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Reservation</button>
+          <p class="form-success" id="formSuccess"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ▸ FOOTER -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="footer-name">Velour<span class="brand-slash">/</span></span>
+      <span class="footer-tagline">Contemporary Fine Dining · BGC, Manila</span>
+    </div>
+    <div class="footer-socials">
+      <a href="#" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+      </a>
+      <a href="#" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.28 6.28 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.79 1.52V6.76a4.85 4.85 0 0 1-1.02-.07z"/></svg>
+      </a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Velour Fine Dining. All rights reserved.</p>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
